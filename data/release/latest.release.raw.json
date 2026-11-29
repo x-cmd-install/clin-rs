@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 11773691,
       "digest": "sha256:78bd23b4a02331f412e11dbdea67a43574510e9d948c7d11d31f807905fc98c5",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-23T11:47:27Z",
       "updated_at": "2026-11-23T11:47:28Z",
       "browser_download_url": "https://github.com/reekta92/clin-rs/releases/download/v0.14.2/clin-rs-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8709612,
       "digest": "sha256:92a5798328e3e7ec0f6248e44cf21a97ad4a2834320622fbc6073d9fb40dbea2",
-      "download_count": 93,
+      "download_count": 98,
       "created_at": "2026-11-23T11:47:28Z",
       "updated_at": "2026-11-23T11:47:29Z",
       "browser_download_url": "https://github.com/reekta92/clin-rs/releases/download/v0.14.2/clin-rs-x86_64-unknown-linux-gnu.tar.xz"
