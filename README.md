@@ -32,27 +32,27 @@ Total: **111,648** lines of code across **215** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.14.2` (2026-11-23)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-11-30
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 592 · **Forks**: 18 · **Open issues**: 88 · **Contributors**: 7
+- **Stars**: 594 · **Forks**: 18 · **Open issues**: 88 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 162 · **Open PRs**: 6 · **Closed issues**: 83 · **Open issues**: 5 · **Commits**: 1481
+- **Releases**: 46 · **Merged PRs**: 166 · **Open PRs**: 2 · **Closed issues**: 84 · **Open issues**: 4 · **Commits**: 1485
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 33 | 6 | 9 | 4 | 39 |
-| last60d | 2026-09-30 | 4 | 79 | 6 | 17 | 5 | 215 |
-| 90d | 2026-08-31 | 7 | 94 | 6 | 29 | 5 | 308 |
-| last180d | 2026-06-02 | 37 | 150 | 6 | 70 | 5 | 1158 |
-| 360d | 2025-12-04 | 46 | 162 | 6 | 83 | 5 | 1356 |
-| last720d | 2024-12-09 | 46 | 162 | 6 | 83 | 5 | 1481 |
+| 30d | 2026-10-31 | 3 | 31 | 2 | 9 | 3 | 35 |
+| last60d | 2026-10-01 | 4 | 83 | 2 | 17 | 4 | 213 |
+| 90d | 2026-09-01 | 7 | 98 | 2 | 30 | 4 | 289 |
+| last180d | 2026-06-03 | 37 | 154 | 2 | 71 | 4 | 1162 |
+| 360d | 2025-12-05 | 46 | 166 | 2 | 84 | 4 | 1360 |
+| last720d | 2024-12-10 | 46 | 166 | 2 | 84 | 4 | 1485 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for clin-rs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:43:16Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:00:42Z._
