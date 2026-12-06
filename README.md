@@ -41,18 +41,18 @@ Total: **111,648** lines of code across **215** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 166 · **Open PRs**: 2 · **Closed issues**: 84 · **Open issues**: 8 · **Commits**: 1485
+- **Releases**: 46 · **Merged PRs**: 166 · **Open PRs**: 5 · **Closed issues**: 84 · **Open issues**: 8 · **Commits**: 1485
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 28 | 2 | 9 | 7 | 35 |
-| last60d | 2026-10-06 | 3 | 82 | 2 | 16 | 8 | 213 |
-| 90d | 2026-09-06 | 6 | 97 | 2 | 29 | 8 | 289 |
-| last180d | 2026-06-08 | 37 | 154 | 2 | 71 | 8 | 1162 |
-| 360d | 2025-12-10 | 46 | 166 | 2 | 84 | 8 | 1360 |
-| last720d | 2024-12-15 | 46 | 166 | 2 | 84 | 8 | 1485 |
+| 30d | 2026-11-06 | 3 | 24 | 5 | 9 | 7 | 35 |
+| last60d | 2026-10-07 | 3 | 82 | 5 | 15 | 8 | 213 |
+| 90d | 2026-09-07 | 6 | 97 | 5 | 29 | 8 | 289 |
+| last180d | 2026-06-09 | 37 | 154 | 5 | 71 | 8 | 1162 |
+| 360d | 2025-12-11 | 46 | 166 | 5 | 84 | 8 | 1360 |
+| last720d | 2024-12-16 | 46 | 166 | 5 | 84 | 8 | 1485 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for clin-rs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:03:32Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:57:54Z._
