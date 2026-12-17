@@ -47,12 +47,12 @@ Total: **112,496** lines of code across **215** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 22 | 1 | 6 | 1 | 26 |
-| last60d | 2026-10-17 | 4 | 77 | 1 | 19 | 3 | 88 |
-| 90d | 2026-09-17 | 7 | 98 | 1 | 30 | 3 | 253 |
-| last180d | 2026-06-19 | 29 | 150 | 1 | 71 | 3 | 958 |
-| 360d | 2025-12-21 | 47 | 173 | 1 | 89 | 3 | 1369 |
-| last720d | 2024-12-26 | 47 | 173 | 1 | 89 | 3 | 1494 |
+| 30d | 2026-11-17 | 2 | 22 | 1 | 6 | 1 | 26 |
+| last60d | 2026-10-18 | 4 | 76 | 1 | 18 | 3 | 88 |
+| 90d | 2026-09-18 | 7 | 97 | 1 | 29 | 3 | 253 |
+| last180d | 2026-06-20 | 29 | 137 | 1 | 68 | 3 | 958 |
+| 360d | 2025-12-22 | 47 | 173 | 1 | 89 | 3 | 1369 |
+| last720d | 2024-12-27 | 47 | 173 | 1 | 89 | 3 | 1494 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for clin-rs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:48:36Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:35:17Z._
