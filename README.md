@@ -32,27 +32,27 @@ Total: **112,496** lines of code across **215** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.14.3` (2026-12-08)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-19
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 608 · **Forks**: 18 · **Open issues**: 92 · **Contributors**: 7
+- **Stars**: 610 · **Forks**: 18 · **Open issues**: 92 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 173 · **Open PRs**: 1 · **Closed issues**: 89 · **Open issues**: 3 · **Commits**: 1494
+- **Releases**: 47 · **Merged PRs**: 178 · **Open PRs**: 1 · **Closed issues**: 89 · **Open issues**: 3 · **Commits**: 1499
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 22 | 1 | 5 | 1 | 26 |
-| last60d | 2026-10-20 | 4 | 71 | 1 | 17 | 3 | 88 |
-| 90d | 2026-09-20 | 7 | 93 | 1 | 27 | 3 | 253 |
-| last180d | 2026-06-22 | 24 | 135 | 1 | 67 | 3 | 958 |
-| 360d | 2025-12-24 | 47 | 173 | 1 | 89 | 3 | 1369 |
-| last720d | 2024-12-29 | 47 | 173 | 1 | 89 | 3 | 1494 |
+| 30d | 2026-11-20 | 2 | 27 | 1 | 5 | 1 | 18 |
+| last60d | 2026-10-21 | 4 | 72 | 1 | 17 | 3 | 62 |
+| 90d | 2026-09-21 | 7 | 98 | 1 | 27 | 3 | 238 |
+| last180d | 2026-06-23 | 24 | 140 | 1 | 66 | 3 | 860 |
+| 360d | 2025-12-25 | 47 | 178 | 1 | 89 | 3 | 1374 |
+| last720d | 2024-12-30 | 47 | 178 | 1 | 89 | 3 | 1499 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for clin-rs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:27:27Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:18:03Z._
