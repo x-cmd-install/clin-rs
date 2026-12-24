@@ -1,0 +1,149 @@
+about:
+  description: "Feature-packed TUI note management app inspired by Obsidian"
+  license: GPL-3.0
+  homepage: 
+  head: 25ee8b7
+  archived: false
+  latestVersion: "v1.0.0"
+  latestRelease: "v1.0.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-24T06:23:26Z
+timeline:
+  created: 2026-03-17
+  lastCommit: 2026-12-23
+  lastVersion: 2026-12-23
+  lastRelease: 2026-12-23
+  lastPrerelease: 
+popularity:
+  star: 612
+  watcher: 2
+  fork: 22
+  release: 48
+  contributor: 9
+  pullRequest: 230
+  issue: 99
+language:
+  Rust: 5087833
+  JavaScript: 11945
+  Python: 7253
+  Nix: 5203
+  Shell: 2808
+totalBytes: 5115042
+recent:
+  last30d:
+    since: 2026-11-24
+    release: 2
+    mergedPR: 19
+    openPR: 0
+    closedIssue: 8
+    openIssue: 5
+    commit: 24
+  last60d:
+    since: 2026-10-25
+    release: 5
+    mergedPR: 62
+    openPR: 0
+    closedIssue: 19
+    openIssue: 6
+    commit: 68
+  last90d:
+    since: 2026-09-25
+    release: 7
+    mergedPR: 101
+    openPR: 0
+    closedIssue: 28
+    openIssue: 7
+    commit: 244
+  last180d:
+    since: 2026-06-27
+    release: 24
+    mergedPR: 140
+    openPR: 0
+    closedIssue: 61
+    openIssue: 7
+    commit: 866
+  last360d:
+    since: 2025-12-29
+    release: 48
+    mergedPR: 181
+    openPR: 0
+    closedIssue: 92
+    openIssue: 7
+    commit: 1380
+  last720d:
+    since: 2025-01-03
+    release: 48
+    mergedPR: 181
+    openPR: 0
+    closedIssue: 92
+    openIssue: 7
+    commit: 1505
+total:
+  release: 48
+  mergedPR: 181
+  openPR: 0
+  closedIssue: 92
+  openIssue: 7
+  commit: 1505
+---
+path: /home/runner/.x-repo/github.com/reekta92/clin-rs
+collectedAt: 2026-12-24T06:23:32Z
+loc:
+  Rust:
+    code: 130587
+    comments: 1241
+    blanks: 6255
+    files: 239
+  Toml:
+    code: 305
+    comments: 7
+    blanks: 15
+    files: 8
+  Yaml:
+    code: 203
+    comments: 0
+    blanks: 0
+    files: 6
+  Nix:
+    code: 185
+    comments: 1
+    blanks: 17
+    files: 4
+  JavaScript:
+    code: 165
+    comments: 4
+    blanks: 0
+    files: 3
+  Python:
+    code: 149
+    comments: 2
+    blanks: 18
+    files: 2
+  Svg:
+    code: 62
+    comments: 1
+    blanks: 1
+    files: 1
+  Sh:
+    code: 41
+    comments: 2
+    blanks: 5
+    files: 1
+  Bash:
+    code: 10
+    comments: 1
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 6238
+    blanks: 2072
+    files: 37
+total:
+  code: 132249
+  comments: 8678
+  blanks: 8464
+  files: 302
+---
+
+---
