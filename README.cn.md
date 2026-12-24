@@ -14,15 +14,15 @@ x install clin-rs
 
 ## 代码洞察
 
-合计: **112,496** 行代码（覆盖前 5 种语言、共 **215** 个文件）。
+合计: **131,707** 行代码（覆盖前 5 种语言、共 **260** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 111,592 | 1,246 | 5,760 | 198 |
+| Rust | 130,587 | 1,241 | 6,255 | 239 |
 | Toml | 305 | 7 | 15 | 8 |
+| Yaml | 203 | 0 | 0 | 6 |
 | Nix | 185 | 1 | 17 | 4 |
-| Python | 149 | 2 | 18 | 2 |
-| JavaScript | 124 | 3 | 0 | 3 |
+| JavaScript | 165 | 4 | 0 | 3 |
 
 ## 源代码
 
@@ -31,47 +31,47 @@ x install clin-rs
 
 ## 发布
 
-- **最新版本**: `v0.14.3` (2026-12-08)
-- **最近提交**: 2026-12-19
+- **最新版本**: `v1.0.0` (2026-12-23)
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 611 · **Fork**: 21 · **开放 issue**: 94 · **贡献者**: 7
+- **Star**: 612 · **Fork**: 22 · **开放 issue**: 99 · **贡献者**: 9
 
 ## 累计统计
 
-- **发布数**: 47 · **已合并 PR**: 178 · **开放 PR**: 3 · **已关闭 issue**: 89 · **开放 issue**: 5 · **提交数**: 1499
+- **发布数**: 48 · **已合并 PR**: 181 · **开放 PR**: 0 · **已关闭 issue**: 92 · **开放 issue**: 7 · **提交数**: 1505
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 16 | 3 | 5 | 3 | 18 |
-| last60d | 2026-10-24 | 4 | 62 | 3 | 17 | 4 | 62 |
-| 90d | 2026-09-24 | 6 | 98 | 3 | 26 | 5 | 238 |
-| last180d | 2026-06-26 | 23 | 140 | 3 | 59 | 5 | 860 |
-| 360d | 2025-12-28 | 47 | 178 | 3 | 89 | 5 | 1374 |
-| last720d | 2025-01-02 | 47 | 178 | 3 | 89 | 5 | 1499 |
+| 30d | 2026-11-24 | 2 | 19 | 0 | 8 | 5 | 24 |
+| last60d | 2026-10-25 | 5 | 62 | 0 | 19 | 6 | 68 |
+| 90d | 2026-09-25 | 7 | 101 | 0 | 28 | 7 | 244 |
+| last180d | 2026-06-27 | 24 | 140 | 0 | 61 | 7 | 866 |
+| 360d | 2025-12-29 | 48 | 181 | 0 | 92 | 7 | 1380 |
+| last720d | 2025-01-03 | 48 | 181 | 0 | 92 | 7 | 1505 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [clin-rs-0.14.3-1.aarch64.rpm](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-0.14.3-1.aarch64.rpm) | 8.4 MiB | `runtime/rpm/aarch64` |
-| [clin-rs-0.14.3-1.x86_64.rpm](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-0.14.3-1.x86_64.rpm) | 8.9 MiB | `runtime/rpm/x86_64` |
-| [clin-rs-0.14.3-x86_64.AppImage](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-0.14.3-x86_64.AppImage) | 11.9 MiB | `other` |
-| [clin-rs-aarch64-apple-darwin.dmg](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-aarch64-apple-darwin.dmg) | 21.9 MiB | `native/darwin/arm64` |
-| [clin-rs-aarch64-apple-darwin.tar.gz](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-aarch64-apple-darwin.tar.gz) | 20.6 MiB | `native/darwin/arm64` |
-| [clin-rs-aarch64-apple-darwin.tar.xz](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-aarch64-apple-darwin.tar.xz) | 13.6 MiB | `native/darwin/arm64` |
-| [clin-rs-aarch64-unknown-linux-gnu.tar.gz](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-aarch64-unknown-linux-gnu.tar.gz) | 10.9 MiB | `native/linux/arm64/glibc` |
-| [clin-rs-aarch64-unknown-linux-gnu.tar.xz](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-aarch64-unknown-linux-gnu.tar.xz) | 7.3 MiB | `native/linux/arm64/glibc` |
-| [clin-rs-x86_64-pc-windows-msvc.zip](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-x86_64-pc-windows-msvc.zip) | 11.3 MiB | `native/win/x64` |
-| [clin-rs-x86_64-unknown-linux-gnu.tar.gz](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-x86_64-unknown-linux-gnu.tar.gz) | 11.7 MiB | `native/linux/x64/glibc` |
-| [clin-rs-x86_64-unknown-linux-gnu.tar.xz](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs-x86_64-unknown-linux-gnu.tar.xz) | 8.3 MiB | `native/linux/x64/glibc` |
-| [clin-rs_0.14.3-1_amd64.deb](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs_0.14.3-1_amd64.deb) | 8.3 MiB | `runtime/deb/amd64` |
-| [clin-rs_0.14.3-1_arm64.deb](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/clin-rs_0.14.3-1_arm64.deb) | 7.2 MiB | `runtime/deb/arm64` |
-| [SHA256SUMS](https://github.com/reekta92/clin-rs/releases/download/v0.14.3/SHA256SUMS) | 1.3 KiB | `other` |
+| [clin-rs-1.0.0-1.aarch64.rpm](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-1.0.0-1.aarch64.rpm) | 8.9 MiB | `runtime/rpm/aarch64` |
+| [clin-rs-1.0.0-1.x86_64.rpm](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-1.0.0-1.x86_64.rpm) | 9.5 MiB | `runtime/rpm/x86_64` |
+| [clin-rs-1.0.0-x86_64.AppImage](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-1.0.0-x86_64.AppImage) | 12.4 MiB | `other` |
+| [clin-rs-aarch64-apple-darwin.dmg](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-aarch64-apple-darwin.dmg) | 23.0 MiB | `native/darwin/arm64` |
+| [clin-rs-aarch64-apple-darwin.tar.gz](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-aarch64-apple-darwin.tar.gz) | 21.7 MiB | `native/darwin/arm64` |
+| [clin-rs-aarch64-apple-darwin.tar.xz](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-aarch64-apple-darwin.tar.xz) | 14.5 MiB | `native/darwin/arm64` |
+| [clin-rs-aarch64-unknown-linux-gnu.tar.gz](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-aarch64-unknown-linux-gnu.tar.gz) | 11.5 MiB | `native/linux/arm64/glibc` |
+| [clin-rs-aarch64-unknown-linux-gnu.tar.xz](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-aarch64-unknown-linux-gnu.tar.xz) | 7.8 MiB | `native/linux/arm64/glibc` |
+| [clin-rs-x86_64-pc-windows-msvc.zip](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-x86_64-pc-windows-msvc.zip) | 11.9 MiB | `native/win/x64` |
+| [clin-rs-x86_64-unknown-linux-gnu.tar.gz](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-x86_64-unknown-linux-gnu.tar.gz) | 12.3 MiB | `native/linux/x64/glibc` |
+| [clin-rs-x86_64-unknown-linux-gnu.tar.xz](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs-x86_64-unknown-linux-gnu.tar.xz) | 8.8 MiB | `native/linux/x64/glibc` |
+| [clin-rs_1.0.0-1_amd64.deb](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs_1.0.0-1_amd64.deb) | 8.9 MiB | `runtime/deb/amd64` |
+| [clin-rs_1.0.0-1_arm64.deb](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/clin-rs_1.0.0-1_arm64.deb) | 7.7 MiB | `runtime/deb/arm64` |
+| [SHA256SUMS](https://github.com/reekta92/clin-rs/releases/download/v1.0.0/SHA256SUMS) | 1.3 KiB | `other` |
 
 ## 改进这些数据
 
@@ -82,4 +82,4 @@ clin-rs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:17:53Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:23:57Z._
