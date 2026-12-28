@@ -14,11 +14,11 @@ x install clin-rs
 
 ## Code insight
 
-Total: **133,200** lines of code across **260** files in the top 5 languages.
+Total: **133,207** lines of code across **260** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 132,081 | 1,271 | 6,332 | 239 |
+| Rust | 132,088 | 1,271 | 6,333 | 239 |
 | Toml | 304 | 7 | 15 | 8 |
 | Yaml | 203 | 0 | 0 | 6 |
 | Nix | 185 | 1 | 17 | 4 |
@@ -32,27 +32,27 @@ Total: **133,200** lines of code across **260** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.2` (2026-12-25)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 613 · **Forks**: 22 · **Open issues**: 101 · **Contributors**: 9
+- **Stars**: 613 · **Forks**: 22 · **Open issues**: 101 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 187 · **Open PRs**: 1 · **Closed issues**: 97 · **Open issues**: 4 · **Commits**: 1516
+- **Releases**: 50 · **Merged PRs**: 188 · **Open PRs**: 0 · **Closed issues**: 98 · **Open issues**: 3 · **Commits**: 1517
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 4 | 25 | 1 | 10 | 3 | 35 |
-| last60d | 2026-10-28 | 7 | 59 | 1 | 22 | 4 | 79 |
-| 90d | 2026-09-28 | 9 | 106 | 1 | 33 | 4 | 255 |
-| last180d | 2026-06-30 | 25 | 145 | 1 | 65 | 4 | 877 |
-| 360d | 2026-01-01 | 50 | 187 | 1 | 97 | 4 | 1391 |
-| last720d | 2025-01-06 | 50 | 187 | 1 | 97 | 4 | 1516 |
+| 30d | 2026-11-28 | 4 | 22 | 0 | 11 | 2 | 32 |
+| last60d | 2026-10-29 | 7 | 59 | 0 | 23 | 3 | 67 |
+| 90d | 2026-09-29 | 9 | 105 | 0 | 32 | 3 | 245 |
+| last180d | 2026-07-01 | 24 | 145 | 0 | 64 | 3 | 826 |
+| 360d | 2026-01-02 | 50 | 188 | 0 | 98 | 3 | 1392 |
+| last720d | 2025-01-07 | 50 | 188 | 0 | 98 | 3 | 1517 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for clin-rs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:59:53Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:56:00Z._
