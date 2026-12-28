@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 22746414,
       "digest": "sha256:62a076f583bade7f8fe8f50ce332f423f0f0bad36428a7d74d2446b742971f88",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-25T14:59:44Z",
       "updated_at": "2026-12-25T15:00:01Z",
       "browser_download_url": "https://github.com/reekta92/clin-rs/releases/download/v1.0.2/clin-rs-aarch64-apple-darwin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 8172460,
       "digest": "sha256:801ec2b46089afe339f4e14596e8788dcdbfcefb05b7be52582774e51b28c3b6",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-25T14:59:46Z",
       "updated_at": "2026-12-25T14:59:47Z",
       "browser_download_url": "https://github.com/reekta92/clin-rs/releases/download/v1.0.2/clin-rs-aarch64-unknown-linux-gnu.tar.xz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 12404932,
       "digest": "sha256:60a1ac6d6c72355c940fd9b1b7c79044669ff57e5bf1e529031c4badb8f47397",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-25T14:59:47Z",
       "updated_at": "2026-12-25T14:59:59Z",
       "browser_download_url": "https://github.com/reekta92/clin-rs/releases/download/v1.0.2/clin-rs-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 9278396,
       "digest": "sha256:7932bae4a5162a640130aaab24a11c5751e2559bbf1d1c54636347df85b0faf8",
-      "download_count": 29,
+      "download_count": 63,
       "created_at": "2026-12-25T14:59:49Z",
       "updated_at": "2026-12-25T14:59:51Z",
       "browser_download_url": "https://github.com/reekta92/clin-rs/releases/download/v1.0.2/clin-rs-x86_64-unknown-linux-gnu.tar.xz"
