@@ -37,7 +37,7 @@ Total: **133,425** lines of code across **260** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 616 · **Forks**: 23 · **Open issues**: 101 · **Contributors**: 11
+- **Stars**: 615 · **Forks**: 23 · **Open issues**: 101 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **133,425** lines of code across **260** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 5 | 23 | 0 | 9 | 1 | 34 |
-| last60d | 2026-11-02 | 8 | 51 | 0 | 23 | 2 | 69 |
-| 90d | 2026-10-03 | 8 | 105 | 0 | 32 | 2 | 247 |
-| last180d | 2026-07-05 | 24 | 145 | 0 | 62 | 2 | 828 |
-| 360d | 2026-01-06 | 51 | 189 | 0 | 99 | 2 | 1394 |
-| last720d | 2025-01-11 | 51 | 189 | 0 | 99 | 2 | 1519 |
+| 30d | 2026-12-03 | 5 | 23 | 0 | 9 | 1 | 34 |
+| last60d | 2026-11-03 | 8 | 51 | 0 | 23 | 2 | 69 |
+| 90d | 2026-10-04 | 8 | 105 | 0 | 32 | 2 | 247 |
+| last180d | 2026-07-06 | 24 | 144 | 0 | 62 | 2 | 828 |
+| 360d | 2026-01-07 | 51 | 189 | 0 | 99 | 2 | 1394 |
+| last720d | 2025-01-12 | 51 | 189 | 0 | 99 | 2 | 1519 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for clin-rs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:15:01Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:46:00Z._
